@@ -1,0 +1,48 @@
+body {
+    font-family: system-ui;
+    background-color: #2b0000; /* Dark red background like Redstone dust */
+    color: #ff4d4d;            /* Bright red text for Redstone vibe */
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #400000; /* Darker red for header */
+    padding: 16px 24px;
+}
+
+header h1 {
+    margin: 0;
+    color: #ff6666;             /* Bright Redstone color */
+}
+
+nav button {
+    margin-left: 12px;
+    padding: 8px 16px;
+    background-color: #550000;  /* Redstone button color */
+    border: none;
+    color: #ff9999;             /* Lighter red text */
+    cursor: pointer;
+}
+
+nav button:hover {
+    background-color: #770000;  /* Hover effect redder */
+}
+
+.page {
+    padding: 24px;
+    background-color: #330000;  /* Slightly darker page background */
+    border-radius: 8px;
+}
+
+#preview {
+    margin-top: 16px;
+    width: 200px;
+    height: 200px;
+    background-color: #660000;  /* Redstone block-style preview */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #ff4d4d;
+}

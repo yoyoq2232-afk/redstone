@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Redstone Mod Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Redstone Mod Library</h1>
+        <nav>
+            <button onclick="showPage('createModPage')">Create Mod</button>
+            <button onclick="showPage('libraryPage')">Library</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Create Mod Page -->
+        <section id="createModPage" class="page" style="display:none;">
+            <h2>Create Mod</h2>
+
+            <label for="modType">Select Pack Type:</label>
+            <select id="modType">
+                <option value="">--Choose Type--</option>
+                <option value="behaviorpack">Behavior Pack</option>
+                <option value="resourcepack">Resource Pack</option>
+                <option value="both">Both (Behavior + Resource)</option>
+            </select>
+
+            <label for="modFile">Select Mod File (.zip only):</label>
+            <input type="file" id="modFile" accept=".zip">
+
+            <label for="modName">Mod Name:</label>
+            <input type="text" id="modName" placeholder="Enter mod name">
+
+            <label for="mcVersion">Minecraft Version:</label>
+            <select id="mcVersion">
+                <option value="1.21.11">1.21.11</option>
+                <option value="1.21.5">1.21.5</option>
+                <option value="1.20.1">1.20.1</option>
+            </select>
+
+            <label for="edition">Edition:</label>
+            <select id="edition">
+                <option value="java">Java</option>
+                <option value="bedrock">Bedrock</option>
+            </select>
+
+            <button id="createModBtn">Create Mod</button>
+        </section>
+
+        <!-- Library Page -->
+        <section id="libraryPage" class="page" style="display:block;">
+            <h2>Library</h2>
+            <input type="text" id="searchMods" placeholder="Search Mods" onkeyup="filterMods()">
+            <div id="library-list"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
